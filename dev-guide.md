@@ -1,7 +1,7 @@
 # Developer guide
 
 ## Kotlin
-Install Kotlin plugin for your Android Studio. See instructions [here](https://kotlinlang.org/#get-kotlin).
+Install Kotlin plugin for your Android Studio. See instructions [here](https://kotlinlang.org/#get-kotlin) and tutorial how to [use Java and Kotlin in same project](https://kotlinlang.org/docs/tutorials/mixing-java-kotlin-intellij.html).
 
 ## Git
 ### Add remote
