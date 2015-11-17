@@ -1,5 +1,8 @@
 # Developer guide
 
+## Kotlin
+Install Kotlin plugin for your Android Studio. See instructions [here](https://kotlinlang.org/#get-kotlin).
+
 ## Git
 ### Add remote
 After you checkout your own fork, add new remote called `vilnius` like this:
